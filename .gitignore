@@ -1,0 +1,12 @@
+# Ficheiros compilados do Java
+*.class
+*.jar
+
+# Pastas de output do Eclipse/Maven
+bin/
+target/
+
+# Ficheiros de metadados do Eclipse
+.project
+.classpath
+.settings/
